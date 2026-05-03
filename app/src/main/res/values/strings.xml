@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">SecureSync Vault</string>
+
+    <!-- Biometric -->
+    <string name="biometric_prompt_title">SecureSync Vault</string>
+    <string name="biometric_prompt_subtitle">Verify your identity to unlock</string>
+    <string name="biometric_prompt_negative">Use master password</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_sync">Sync Updates</string>
+    <string name="notification_channel_sync_desc">Notifications about vault synchronisation</string>
+    <string name="notification_channel_security">Security Alerts</string>
+    <string name="notification_channel_security_desc">Critical security notifications</string>
+    <string name="notification_channel_alerts">General Alerts</string>
+    <string name="notification_channel_alerts_desc">General vault notifications</string>
+
+    <!-- Errors -->
+    <string name="error_login_failed">Login failed. Check your credentials and try again.</string>
+    <string name="error_register_failed">Registration failed. The email may already be in use.</string>
+    <string name="error_sync_failed">Sync failed. Will retry when connected.</string>
+    <string name="error_biometric_failed">Biometric authentication failed.</string>
+    <string name="error_master_password_invalid">Invalid master password.</string>
+    <string name="error_export_failed">Export failed. Check available storage.</string>
+    <string name="error_import_failed">Import failed. Wrong passphrase or corrupted file.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_vault_icon">Vault icon</string>
+    <string name="cd_fingerprint">Fingerprint authentication</string>
+    <string name="cd_sync">Synchronise vault</string>
+    <string name="cd_favourite">Mark as favourite</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_reveal">Reveal password</string>
+    <string name="cd_hide">Hide password</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_more_options">More options</string>
+</resources>

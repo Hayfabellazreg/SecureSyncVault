@@ -1,0 +1,10 @@
+<resources>
+    <!-- Vault background (matches VaultColors.Background in Compose) -->
+    <color name="vault_background">#0D1117</color>
+    <!-- Primary teal accent -->
+    <color name="vault_primary">#00D4AA</color>
+    <!-- Surface -->
+    <color name="vault_surface">#161B22</color>
+    <!-- For notification icons -->
+    <color name="vault_notification_color">#00D4AA</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FileProvider paths for SecureSync Vault.
+    Used when sharing exported backup files via Intent.
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Internal app files directory (Context.getFilesDir()) -->
+    <files-path name="vault_exports" path="exports/" />
+
+    <!-- External files (public Downloads) -->
+    <external-files-path name="vault_external_exports" path="exports/" />
+
+    <!-- Cache dir (for temp files during import) -->
+    <cache-path name="vault_cache" path="vault_imports/" />
+</paths>

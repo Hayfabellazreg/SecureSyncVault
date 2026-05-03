@@ -1,0 +1,26 @@
+<resources>
+    <!-- Base Material3 theme — actual colors come from Compose -->
+    <style name="Theme.SecureSyncVault" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/vault_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/is_light_status_bar</item>
+    </style>
+
+    <!-- Splash screen theme (used only for the very first frame) -->
+    <style name="Theme.SecureSyncVault.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/vault_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_vault_splash</item>
+        <item name="windowSplashScreenAnimationDuration">300</item>
+        <item name="postSplashScreenTheme">@style/Theme.SecureSyncVault</item>
+    </style>
+
+    <style name="Theme.SecureSyncVault.Transparent" parent="Theme.SecureSyncVault">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+</resources>

@@ -139,6 +139,6 @@ Ce projet est sous licence MIT.
 
 ## 👩‍💻 Auteur
 
-Développé par [Votre Nom]
+Développé par [Ben lazreg haifa]
 
 ---

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "19735003134",
+    "project_id": "syncvault-b8590",
+    "storage_bucket": "syncvault-b8590.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:19735003134:android:fc2f6a4f153b70e6b4caaf",
+        "android_client_info": {
+          "package_name": "com.securesyncvault"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPIXY9WydYh-ohF3xoHLFSxoALj1gZlS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

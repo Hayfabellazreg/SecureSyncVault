@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 12+ Data Extraction Rules.
+    Vault data must NOT be backed up to Google Drive / cloud — it is
+    encrypted locally and synced via the app's own server.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude Room database (contains encrypted vault items) -->
+        <exclude domain="database" path="secure_sync_vault.db" />
+        <exclude domain="database" path="secure_sync_vault.db-shm" />
+        <exclude domain="database" path="secure_sync_vault.db-wal" />
+        <!-- Exclude Sugar ORM database (activity logs) -->
+        <exclude domain="database" path="secure_vault_logs.db" />
+        <!-- Exclude DataStore preferences (auth tokens, master password hash) -->
+        <exclude domain="file" path="datastore/" />
+        <!-- Exclude shared prefs if any remain -->
+        <exclude domain="sharedpref" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <!-- Same exclusions for device-to-device transfer -->
+        <exclude domain="database" path="secure_sync_vault.db" />
+        <exclude domain="database" path="secure_vault_logs.db" />
+        <exclude domain="file" path="datastore/" />
+        <exclude domain="sharedpref" path="." />
+    </device-transfer>
+</data-extraction-rules>
